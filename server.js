@@ -45,8 +45,8 @@ function shuffle(a) {
 // 공격 카드의 위력 (0이면 공격 카드 아님)
 function attackPower(c) {
   if (c === 'JC') return 7;
-  if (c === 'JB') return 5;
-  if (c === 'SA') return 5;
+  if (c === 'JB') return 7;
+  if (c === 'SA') return 3;
   const r = rankOf(c);
   if (r === 'A') return 3;
   if (r === '2') return 2;
